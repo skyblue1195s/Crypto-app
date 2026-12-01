@@ -436,7 +436,7 @@ fun NewsTab(viewModel: CryptoViewModel) {
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text(
-                                    text = article.sourceName.uppercase(),
+                                    text = "${article.sourceName.uppercase()} • By ${article.author}",
                                     color = CryptoGold,
                                     fontSize = 11.sp,
                                     fontWeight = FontWeight.Bold,
@@ -1239,6 +1239,81 @@ fun SettingsTab(viewModel: CryptoViewModel) {
                     Icon(AppIcons.Sync, contentDescription = "Sync", tint = CryptoDarkBg)
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(Translations.getString("sync_button", language), color = CryptoDarkBg, fontWeight = FontWeight.Bold)
+                }
+            }
+        }
+
+        // Contact Us Card
+        Card(
+            colors = CardDefaults.cardColors(containerColor = CryptoSurface),
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("card_contact_us")
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        imageVector = AppIcons.Language,
+                        contentDescription = "Contact",
+                        tint = CryptoGold,
+                        modifier = Modifier.size(22.dp)
+                    )
+                    Spacer(modifier = Modifier.width(10.dp))
+                    Text(
+                        text = Translations.getString("contact_title", language),
+                        color = CryptoTextPrimary,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 15.sp
+                    )
+                }
+                Text(
+                    text = Translations.getString("contact_desc", language),
+                    color = CryptoTextSecondary,
+                    fontSize = 12.sp
+                )
+                HorizontalDivider(color = CryptoSurfaceVariant)
+                DetailItem(label = Translations.getString("email_label", language), value = Translations.getString("email_value", language))
+                DetailItem(label = Translations.getString("phone_label", language), value = Translations.getString("phone_value", language))
+                DetailItem(label = Translations.getString("address_label", language), value = Translations.getString("address_value", language))
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Button(
+                        onClick = {
+                            try {
+                                val intent = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:khacdieu1195@gmail.com"))
+                                context.startActivity(intent)
+                            } catch (e: Exception) {
+                                e.printStackTrace()
+                            }
+                        },
+                        colors = ButtonDefaults.buttonColors(containerColor = CryptoGold),
+                        modifier = Modifier.weight(1f).testTag("contact_email_button")
+                    ) {
+                        Text(Translations.getString("email_button", language), color = CryptoDarkBg, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                    }
+
+                    OutlinedButton(
+                        onClick = {
+                            try {
+                                val intent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:+15553829471"))
+                                context.startActivity(intent)
+                            } catch (e: Exception) {
+                                e.printStackTrace()
+                            }
+                        },
+                        modifier = Modifier.weight(1f).testTag("contact_call_button"),
+                        border = ButtonDefaults.outlinedButtonBorder(enabled = true).copy(width = 1.dp)
+                    ) {
+                        Text(Translations.getString("call_button", language), color = CryptoGold, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                    }
                 }
             }
         }

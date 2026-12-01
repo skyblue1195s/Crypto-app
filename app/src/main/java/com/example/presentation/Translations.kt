@@ -90,7 +90,17 @@ object Translations {
         "btc_test_alert_toast" to "Test BTC alert sent! Check your notification shade.",
         "notification_permission_btn" to "Grant Notification Permission",
         "notification_permission_desc" to "Notification permission is needed to deliver price alerts on Android 13+.",
-        "btc_fluctuation_alert_active" to "Active (Monitoring BTC)"
+        "btc_fluctuation_alert_active" to "Active (Monitoring BTC)",
+        "contact_title" to "Contact Editorial Office & Support",
+        "contact_desc" to "Reach out to our editorial team or customer support via email, phone, or office visit.",
+        "email_label" to "Support Email",
+        "phone_label" to "Office Phone Number",
+        "address_label" to "Editorial Office Address",
+        "email_value" to "khacdieu1195@gmail.com",
+        "phone_value" to "+1 (555) 382-9471",
+        "address_value" to "100 Financial Plaza, Suite 400, New York, NY 10005",
+        "email_button" to "Send Email",
+        "call_button" to "Call Office"
     )
 
     private val vi = mapOf(
@@ -182,7 +192,17 @@ object Translations {
         "btc_test_alert_toast" to "Đã gửi thông báo cảnh báo BTC! Hãy kéo thanh thông báo để xem.",
         "notification_permission_btn" to "Cấp quyền thông báo",
         "notification_permission_desc" to "Cần cấp quyền thông báo để hiển thị cảnh báo giá trên Android 13+.",
-        "btc_fluctuation_alert_active" to "Đang hoạt động (Đang theo dõi)"
+        "btc_fluctuation_alert_active" to "Đang hoạt động (Đang theo dõi)",
+        "contact_title" to "Liên hệ Tòa soạn & Hỗ trợ",
+        "contact_desc" to "Liên hệ với đội ngũ biên tập hoặc hỗ trợ khách hàng qua email, điện thoại hoặc ghé thăm văn phòng.",
+        "email_label" to "Email Hỗ trợ",
+        "phone_label" to "Số điện thoại Tòa soạn",
+        "address_label" to "Địa chỉ Văn phòng",
+        "email_value" to "khacdieu1195@gmail.com",
+        "phone_value" to "+1 (555) 382-9471",
+        "address_value" to "100 Financial Plaza, Suite 400, New York, NY 10005",
+        "email_button" to "Gửi Email",
+        "call_button" to "Gọi Điện Thoại"
     )
 
     fun getString(key: String, lang: String): String {
