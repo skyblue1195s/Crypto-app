@@ -97,8 +97,8 @@ object Translations {
         "phone_label" to "Office Phone Number",
         "address_label" to "Editorial Office Address",
         "email_value" to "khacdieu1195@gmail.com",
-        "phone_value" to "+1 (555) 382-9471",
-        "address_value" to "100 Financial Plaza, Suite 400, New York, NY 10005",
+        "phone_value" to "+84 969293735",
+        "address_value" to "194/18, CMT8, Binh Thuy, Can Tho",
         "email_button" to "Send Email",
         "call_button" to "Call Office"
     )
@@ -199,8 +199,8 @@ object Translations {
         "phone_label" to "Số điện thoại Tòa soạn",
         "address_label" to "Địa chỉ Văn phòng",
         "email_value" to "khacdieu1195@gmail.com",
-        "phone_value" to "+1 (555) 382-9471",
-        "address_value" to "100 Financial Plaza, Suite 400, New York, NY 10005",
+        "phone_value" to "+84 969293735",
+        "address_value" to "194/18, CMT8, Binh Thuy, Can Tho",
         "email_button" to "Gửi Email",
         "call_button" to "Gọi Điện Thoại"
     )

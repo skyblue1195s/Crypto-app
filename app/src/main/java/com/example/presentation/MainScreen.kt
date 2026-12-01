@@ -1303,7 +1303,7 @@ fun SettingsTab(viewModel: CryptoViewModel) {
                     OutlinedButton(
                         onClick = {
                             try {
-                                val intent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:+15553829471"))
+                                val intent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:+84969293735"))
                                 context.startActivity(intent)
                             } catch (e: Exception) {
                                 e.printStackTrace()
