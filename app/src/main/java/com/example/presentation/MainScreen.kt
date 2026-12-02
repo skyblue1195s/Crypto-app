@@ -436,7 +436,7 @@ fun NewsTab(viewModel: CryptoViewModel) {
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text(
-                                    text = "${article.sourceName.uppercase()} • By ${article.author}",
+                                    text = "${article.sourceName.uppercase()}",
                                     color = CryptoGold,
                                     fontSize = 11.sp,
                                     fontWeight = FontWeight.Bold,
